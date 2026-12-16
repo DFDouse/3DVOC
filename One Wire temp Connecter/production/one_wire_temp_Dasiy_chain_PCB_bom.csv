@@ -1,0 +1,6 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+D1,LED_SK6812_PLCC4_5.0x5.0mm_P3.2mm,1,NeoPixel_THT,
+J1,RJ25_Wayconn_MJEA-660X1_Horizontal,1,6P6C_Shielded,
+J2,TerminalBlock_MetzConnect_Type011_RT05504HBLC_1x04_P5.00mm_Horizontal,1,Screw_Terminal_01x04,
+"J5, J6, J7",Wurth 4p4c 615004143821,3,4P4C_Shielded,
+POWERLED1,LED_D3.0mm_Clear,1,LED,

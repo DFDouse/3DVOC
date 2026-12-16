@@ -1,6 +1,0 @@
-﻿Designator,Footprint,Quantity,Value,LCSC Part #
-D1,LED_SK6812_PLCC4_5.0x5.0mm_P3.2mm,1,NeoPixel_THT,
-D2,LED_D3.0mm_Clear,1,LED,
-INPUT1,RJ25_Wayconn_MJEA-660X1_Horizontal,1,6P6C_Shielded,
-U1,TO-92_Inline,1,DS18B20,
-VOCSENSOR1,JST_PH_S4B-PH-K_1x04_P2.00mm_Horizontal,1,Conn_01x04_Pin,
